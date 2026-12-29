@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="light" name="color-scheme"/>
+<meta content="StyleGuide turns a rough idea into a design-directed prompt for AI builders." name="description"/>
+<link href="data:," rel="icon"/>
+<title>StyleGuide</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;family=Caveat:wght@600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Silkscreen:wght@400;700&amp;family=VT323&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+
+
+
+
+
+
+<link href="css/styles.css" rel="stylesheet"/></head>
+<body>
+<svg aria-hidden="true" height="0" style="position:absolute" width="0"><defs>
+<filter height="160%" id="rough" width="116%" x="-8%" y="-30%"><feturbulence basefrequency="0.035 0.14" numoctaves="2" result="n" seed="7" type="fractalNoise"></feturbulence><fedisplacementmap in="SourceGraphic" in2="n" scale="5"></fedisplacementmap></filter>
+<filter height="160%" id="roughSoft" width="116%" x="-8%" y="-30%"><feturbulence basefrequency="0.02 0.09" numoctaves="2" result="n" seed="11" type="fractalNoise"></feturbulence><fedisplacementmap in="SourceGraphic" in2="n" scale="9"></fedisplacementmap></filter>
+<g id="splatShape"><path d="M50 34c7-3 16 1 19 8 4 8 1 17-6 21-6 4-15 6-22 2C33 61 28 53 30 45c1-7 9-14 20-11Z" fill="currentColor"></path><circle cx="76" cy="34" fill="currentColor" r="4.2"></circle><circle cx="86" cy="26" fill="currentColor" r="2.6"></circle><circle cx="94" cy="20" fill="currentColor" r="1.5"></circle><circle cx="24" cy="66" fill="currentColor" r="3.4"></circle><circle cx="14" cy="74" fill="currentColor" r="2"></circle><circle cx="70" cy="70" fill="currentColor" r="3"></circle><circle cx="80" cy="78" fill="currentColor" r="1.7"></circle><circle cx="34" cy="24" fill="currentColor" r="2.8"></circle><path d="M64 44c8-2 16-6 23-12-5 8-12 14-20 17Z" fill="currentColor"></path><path d="M40 62c-6 5-13 8-20 9 5-6 11-10 17-12Z" fill="currentColor"></path></g>
+</defs></svg>
+<div aria-hidden="true" id="progress"><i></i></div>
+<header class="topbar">
+<div class="wrap topbar-in">
+<a class="wordmark" href="#/"><svg aria-hidden="true" class="palette-mark" viewbox="0 0 40 40"><path d="M20 3C10 3 3 10.6 3 19.6 3 28 9.4 34 17 34c2.4 0 3.4-1.6 3.4-3.2 0-1.4.9-2.3 2.5-2.3H28c5 0 9-4 9-9.2C37 10.4 29.4 3 20 3Z" fill="#fff" stroke="#16181D" stroke-width="2.4"></path><circle cx="12" cy="14" fill="#FF6B5E" r="3.4"></circle><circle cx="22" cy="10.5" fill="#FFC53D" r="3.4"></circle><circle cx="30" cy="16" fill="#1FA8A0" r="3.4"></circle><circle cx="12.5" cy="24" fill="#2451E6" r="3.4"></circle><circle cx="22" cy="21" fill="#FF8FB5" r="3"></circle></svg><span>Style<em>Guide</em></span></a>
+<nav aria-label="Pages" class="topnav"><span aria-hidden="true" id="navInk"></span>
+<a data-nav="home" href="#/">Home</a>
+<a data-nav="templates" href="#/templates">Templates</a>
+<a data-nav="examples" href="#/examples">Examples</a>
+<a data-nav="customizer" href="#/customizer">Customizer</a>
+<a data-nav="rules" href="#/rules">Rules</a>
+<a data-nav="audit" href="#/audit">Audit</a>
+</nav>
+</div>
+</header>
+<div aria-hidden="true" class="paint-drips"><svg preserveaspectratio="none" viewbox="0 0 1200 34"><path d="M0 0h1200v6c-40 0-38 26-62 26S1120 8 1080 8s-30 18-54 18-36-20-70-20-34 24-58 24-28-22-62-22-32 16-56 16-38-18-72-18-30 26-56 26S620 6 580 6s-34 20-60 20S486 4 450 4s-32 24-58 24S360 8 320 8s-30 18-56 18-36-22-70-22-32 26-58 26S104 6 66 6 30 24 0 24Z" fill="#16181D"></path></svg><i class="drip d-coral"></i><i class="drip d-teal"></i><i class="drip d-sun"></i><i class="drip d-pink"></i></div>
+<div aria-hidden="true" id="paintWipe"><svg preserveaspectratio="none" viewbox="0 0 120 100">
+<g filter="url(#roughSoft)">
+<path d="M-6 6 C30 -2 70 12 104 4 L112 16 L104 30 L114 44 L105 58 L113 72 L104 86 L110 98 C70 104 30 92 -6 100Z" fill="#FF6B5E"></path>
+<path d="M-6 26 C34 18 72 32 106 24 L112 40 L104 54 L112 68 C72 78 32 66 -6 74Z" fill="#1FA8A0" opacity=".88"></path>
+<path d="M-6 46 C36 40 74 52 108 44 L112 58 C74 68 34 58 -6 64Z" fill="#FFC53D" opacity=".9"></path>
+<path d="M2 16 C40 10 76 20 104 14 M2 38 C42 32 78 42 106 36 M2 58 C40 52 76 60 104 54 M2 82 C38 76 72 86 102 80" fill="none" opacity=".35" stroke="#ffffff" stroke-width="1.1"></path>
+<path d="M104 10 l14 3 M105 34 l15 2 M104 62 l14 4 M105 88 l13 2" stroke="#FF6B5E" stroke-linecap="round" stroke-width="2.4"></path>
+</g></svg></div>
+<div aria-hidden="true" class="tool-rail">
+<span class="rail-tool on" title="Brush"><svg viewbox="0 0 24 24"><path d="M15.5 3.5 20.5 8.5 12 17l-4.5.8L8.3 13Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path><path d="M8.3 13c-2 .6-3.6 2.4-4.3 5.7 3.3-.7 5.1-2.3 5.7-4.3" fill="#FF6B5E"></path></svg></span>
+<span class="rail-tool" title="Text"><svg viewbox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.9"></path></svg></span>
+<span class="rail-tool" title="Shapes"><svg viewbox="0 0 24 24"><rect fill="none" height="10" rx="1.5" stroke="#1FA8A0" stroke-width="1.9" width="10" x="3.5" y="3.5"></rect><circle cx="15.5" cy="15.5" fill="none" r="5" stroke="#FF6B5E" stroke-width="1.9"></circle></svg></span>
+<span class="rail-tool" title="Colour"><svg viewbox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="8.5" stroke="currentColor" stroke-width="1.8"></circle><circle cx="9" cy="9" fill="#FFC53D" r="2"></circle><circle cx="15" cy="10" fill="#1FA8A0" r="2"></circle><circle cx="10" cy="15.5" fill="#FF8FB5" r="2"></circle></svg></span>
+<span class="rail-tool" title="Image"><svg viewbox="0 0 24 24"><rect fill="none" height="14" rx="2" stroke="currentColor" stroke-width="1.8" width="17" x="3.5" y="5"></rect><circle cx="9" cy="10" fill="#FFC53D" r="1.8"></circle><path d="m5 17 4.5-4.5 3 3L16 12l3 3.5" fill="none" stroke="#38B764" stroke-linejoin="round" stroke-width="1.9"></path></svg></span>
+<span class="rail-swatch" style="background:#FF6B5E"></span><span class="rail-swatch" style="background:#FFC53D"></span><span class="rail-swatch" style="background:#1FA8A0"></span><span class="rail-swatch" style="background:#2451E6"></span>
+</div>
+<main>
+<!-- ============ HOME ============ -->
+<div class="page" id="page-home">
+<div class="wrap hero" id="heroZone">
+<svg aria-hidden="true" class="splatter sp1" data-depth="26" viewbox="0 0 100 100"><use href="#splatShape"></use></svg><svg aria-hidden="true" class="splatter sp2" data-depth="18" viewbox="0 0 100 100"><use href="#splatShape"></use></svg><svg aria-hidden="true" class="splatter sp3" data-depth="30" viewbox="0 0 100 100"><use href="#splatShape"></use></svg><svg aria-hidden="true" class="splatter sp4" data-depth="14" viewbox="0 0 100 100"><use href="#splatShape"></use></svg><svg aria-hidden="true" class="splatter sp5" data-depth="22" viewbox="0 0 100 100"><use href="#splatShape"></use></svg><svg aria-hidden="true" class="splatter sp6" data-depth="16" viewbox="0 0 100 100"><use href="#splatShape"></use></svg>
+<div class="hero-grid">
+<div class="sel-box" id="selBox">
+<i class="handle h-tl"></i><i class="handle h-tr"></i><i class="handle h-bl"></i><i class="handle h-br"></i><i class="handle h-tm"></i><i class="handle h-bm"></i>
+<h1 aria-label="Your tool works. It just looks AI-made.">
+<span class="line"><span>Your tool works.</span></span>
+<span class="line"><span>It just looks</span></span>
+<span class="line"><span><span id="cycleWord">modern.</span></span></span>
+</h1>
+<svg aria-hidden="true" class="brush-under" preserveaspectratio="none" viewbox="0 0 460 34">
+<defs><mask id="brushMask"><path class="brush-mask-path" d="M4 20 C130 9 310 25 456 13" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="30"></path></mask></defs>
+<g mask="url(#brushMask)"><g filter="url(#rough)">
+<path d="M2 21 C70 10 150 8 235 13 C320 18 400 12 458 10 L456 16 C390 22 310 24 228 21 C150 18 70 24 4 26 Z" fill="#FFC53D"></path>
+<path d="M6 19 C120 11 300 20 450 12" fill="none" opacity=".8" stroke="#FFDF8A" stroke-width="2.4"></path>
+<path d="M10 23 C140 16 320 23 438 15" fill="none" opacity=".65" stroke="#E8A81C" stroke-width="2"></path>
+<path d="M30 16 C160 10 330 17 420 12" fill="none" opacity=".7" stroke="#FFF0BC" stroke-width="1.4"></path>
+<ellipse cx="16" cy="20" fill="#E8A81C" opacity=".55" rx="15" ry="6"></ellipse>
+<path d="M392 13 l52-2 M398 18 l46-3 M388 22 l40-2" opacity=".85" stroke="#FFF9EE" stroke-width="1.6"></path>
+</g></g></svg>
+</div>
+<div aria-hidden="true" class="hero-art">
+<span class="sticker-star" data-depth="34">make<br/>it yours</span>
+<svg class="studio-svg" data-depth="16" viewbox="0 0 300 240">
+<path d="M118 128 C70 128 38 100 38 66 C38 34 68 12 108 12 C152 12 182 38 182 72 C182 92 168 104 150 104 L136 104 C124 104 118 112 118 121 C118 128 124 128 118 128Z" fill="#fff" stroke="#16181D" stroke-linejoin="round" stroke-width="3.5"></path>
+<g class="pal-blob"><circle cx="72" cy="48" fill="#FF6B5E" r="13.5"></circle><path d="M62 54a12 12 0 0 0 20 4" fill="none" opacity=".6" stroke="#D6453A" stroke-width="3"></path><path d="M64 44a9 9 0 0 1 12-6" fill="none" opacity=".8" stroke="#FFB3A8" stroke-linecap="round" stroke-width="3"></path><ellipse cx="66" cy="41" fill="#fff" opacity=".85" rx="4.6" ry="2.8" transform="rotate(-24 66 41)"></ellipse></g>
+<g class="pal-blob"><circle cx="112" cy="34" fill="#FFC53D" r="13.5"></circle><path d="M102 40a12 12 0 0 0 20 4" fill="none" opacity=".6" stroke="#DE9E14" stroke-width="3"></path><path d="M104 30a9 9 0 0 1 12-6" fill="none" opacity=".85" stroke="#FFE3A1" stroke-linecap="round" stroke-width="3"></path><ellipse cx="106" cy="27" fill="#fff" opacity=".9" rx="4.6" ry="2.8" transform="rotate(-24 106 27)"></ellipse></g>
+<g class="pal-blob"><circle cx="150" cy="52" fill="#1FA8A0" r="13.5"></circle><path d="M140 58a12 12 0 0 0 20 4" fill="none" opacity=".6" stroke="#12736D" stroke-width="3"></path><path d="M142 48a9 9 0 0 1 12-6" fill="none" opacity=".8" stroke="#8FE0D9" stroke-linecap="round" stroke-width="3"></path><ellipse cx="144" cy="45" fill="#fff" opacity=".85" rx="4.6" ry="2.8" transform="rotate(-24 144 45)"></ellipse></g>
+<g class="pal-blob"><circle cx="66" cy="86" fill="#2451E6" r="13.5"></circle><path d="M56 92a12 12 0 0 0 20 4" fill="none" opacity=".55" stroke="#17337F" stroke-width="3"></path><path d="M58 82a9 9 0 0 1 12-6" fill="none" opacity=".8" stroke="#9DB6FF" stroke-linecap="round" stroke-width="3"></path><ellipse cx="60" cy="79" fill="#fff" opacity=".85" rx="4.6" ry="2.8" transform="rotate(-24 60 79)"></ellipse></g>
+<g class="pal-blob"><circle cx="108" cy="80" fill="#FF8FB5" r="11.5"></circle><path d="M99 85a10 10 0 0 0 17 3" fill="none" opacity=".6" stroke="#E05C8B" stroke-width="2.6"></path><ellipse cx="103" cy="74" fill="#fff" opacity=".9" rx="4" ry="2.4" transform="rotate(-24 103 74)"></ellipse></g>
+<g class="brush-g">
+<path d="M264 12 L202 78" stroke="#16181D" stroke-linecap="round" stroke-width="31"></path>
+<path d="M264 12 L202 78" stroke="#E8B06A" stroke-linecap="round" stroke-width="22"></path>
+<path d="M206 74 L186 96" stroke="#16181D" stroke-linecap="round" stroke-width="29"></path>
+<path d="M206 74 L186 96" stroke="#C9CED6" stroke-linecap="round" stroke-width="20"></path>
+<path class="bristle" d="M196 88 L176 108 C166 118 154 124 142 126 C146 112 154 100 164 92 L178 78Z" fill="#FF6B5E" stroke="#16181D" stroke-linejoin="round" stroke-width="3"></path>
+<path d="M188 90 L160 114 M180 84 L152 108 M194 96 L170 118" fill="none" opacity=".55" stroke="#D6453A" stroke-width="2"></path>
+<ellipse cx="158" cy="112" fill="#FFB3A8" opacity=".8" rx="7" ry="3.4" transform="rotate(-38 158 112)"></ellipse>
+<circle class="brush-drip" cx="146" cy="130" fill="#FF6B5E" r="4"></circle>
+</g>
+<g filter="url(#rough)"><path class="stroke-path" d="M40 196 C90 178 130 210 178 192 C214 179 244 196 268 186" fill="none" stroke="#1FA8A0" stroke-linecap="round" stroke-width="13"></path>
+<path class="stroke-path streak" d="M44 192 C92 175 132 206 178 189 C212 177 242 192 264 183" fill="none" opacity=".75" stroke="#7FD8D1" stroke-linecap="round" stroke-width="2.6"></path>
+<path class="stroke-path streak" d="M46 200 C94 183 134 213 180 196" fill="none" opacity=".6" stroke="#12736D" stroke-linecap="round" stroke-width="2.2"></path></g>
+<g filter="url(#rough)"><path class="stroke-path s2" d="M52 222 C104 208 150 230 206 216" fill="none" stroke="#FF8FB5" stroke-linecap="round" stroke-width="11"></path>
+<path class="stroke-path s2 streak" d="M56 219 C106 206 150 226 202 213" fill="none" opacity=".8" stroke="#FFC7DA" stroke-linecap="round" stroke-width="2.2"></path></g>
+<circle cx="256" cy="120" fill="#FFC53D" r="5"></circle><circle cx="272" cy="142" fill="#FF6B5E" r="3.5"></circle><circle cx="240" cy="150" fill="#2451E6" r="3"></circle>
+<path d="M232 34 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3Z" fill="#FFC53D"></path>
+</svg>
+<div aria-hidden="true" class="blob-morph" data-depth="26"></div><svg aria-hidden="true" class="paint-tube" data-depth="22" viewbox="0 0 90 60"><path d="M8 18h52l8 12-8 12H8Z" fill="#FFC53D" stroke="#16181D" stroke-width="3"></path><path d="M60 18l10-8v40l-10-8Z" fill="#C9CED6" stroke="#16181D" stroke-width="3"></path><g class="dollop"><path d="M76 38c-3-7 1-15 8-16 8-1 13 6 11 13-1 6-6 9-11 8-4 0-7-2-8-5Z" fill="#FF6B5E"></path><ellipse cx="81" cy="27" fill="#fff" opacity=".85" rx="3.6" ry="2.2" transform="rotate(-24 81 27)"></ellipse></g><path d="M16 24h34M16 36h26" stroke="#16181D" stroke-linecap="round" stroke-width="4"></path></svg><div class="picker-row" data-depth="30"><span style="background:#FF6B5E"></span><span style="background:#FFC53D"></span><span style="background:#38B764"></span><span style="background:#1FA8A0"></span><span style="background:#2451E6"></span><span style="background:#FF8FB5"></span><span class="picker-ring"></span></div>
+</div>
+</div>
+<div class="hero-row">
+<p class="hero-sub"><b>Describe it. Pick a world. Paste the prompt.</b></p>
+<a class="hero-cta" href="#improver" id="heroCta">Build my prompt <span class="arr">↓</span></a>
+</div>
+</div>
+<section class="wrap improver" id="improver">
+<div class="workspace"><span aria-hidden="true" class="tape tape-l"></span><span aria-hidden="true" class="tape tape-r"></span>
+<div class="tool-head"><h2>Prompt improver</h2></div>
+<div class="presets">
+<button aria-pressed="true" class="chip-btn" data-preset="business" type="button">Small business</button>
+<button aria-pressed="false" class="chip-btn" data-preset="store" type="button">Online store</button>
+<button aria-pressed="false" class="chip-btn" data-preset="app" type="button">App landing page</button>
+<button class="chip-btn" id="clearBtn" type="button">Clear</button>
+</div>
+<div class="tool-grid">
+<form autocomplete="off" class="form-panel" id="improverForm">
+<div class="field"><label for="fWhat">Building</label>
+<input id="fWhat" placeholder="a website for a local plumbing company" type="text"/></div>
+<div class="field"><label for="fRough">Your prompt</label>
+<textarea id="fRough" placeholder="Kept word for word."></textarea></div>
+<div class="field-row">
+<div class="field"><label for="fType">Type</label>
+<select id="fType">
+<option value="game">Game</option><option value="tool">Tool</option>
+<option value="dashboard">Dashboard</option><option value="landing">Landing page</option>
+<option value="portfolio">Portfolio</option><option value="store">Store</option>
+<option value="other">Other</option>
+</select></div>
+<div class="field"><label for="fTool">Builder</label>
+<select id="fTool">
+<option value="lovable">Lovable</option><option value="cursor">Cursor</option>
+<option value="v0">v0</option><option value="bolt">Bolt</option>
+<option value="Muse">Muse</option><option value="replit">Replit</option>
+<option value="generic">Other</option>
+</select></div>
+</div>
+<div class="field"><span class="flabel">Style world</span>
+<div aria-label="Style world" class="style-pick" id="stylePick" role="group"></div></div>
+<div class="field"><label for="fAudience">For</label>
+<input id="fAudience" placeholder="homeowners deciding who to call" type="text"/></div>
+<div class="field-row">
+<div class="field"><span class="flabel">Density</span>
+<div aria-label="Density" class="seg" data-seg="density" role="group">
+<button data-val="airy" type="button">Airy</button>
+<button data-val="balanced" type="button">Balanced</button>
+<button data-val="dense" type="button">Dense</button></div></div>
+<div class="field"><span class="flabel">Corners</span>
+<div aria-label="Corners" class="seg" data-seg="corners" role="group">
+<button data-val="square" type="button">Square</button>
+<button data-val="slight" type="button">Rounded</button>
+<button data-val="pill" type="button">Pill</button></div></div>
+</div>
+<div class="field-row">
+<div class="field"><span class="flabel">Motion</span>
+<div aria-label="Motion" class="seg" data-seg="motion" role="group">
+<button data-val="none" type="button">None</button>
+<button data-val="subtle" type="button">Subtle</button>
+<button data-val="lively" type="button">Lively</button></div></div>
+<div class="field"><span class="flabel">Tone</span>
+<div aria-label="Tone" class="seg" data-seg="tone" role="group">
+<button data-val="plain" type="button">Plain</button>
+<button data-val="playful" type="button">Playful</button>
+<button data-val="technical" type="button">Technical</button>
+<button data-val="warm" type="button">Warm</button></div></div>
+</div>
+</form>
+<div class="out-col">
+<div class="out-panel" id="outPanel">
+<div class="out-actions">
+<button class="btn btn-yellow" id="copyPromptBtn" type="button">Copy prompt</button>
+<button class="btn btn-ghost" id="downloadBtn" type="button">Download</button>
+<span aria-live="polite" class="copy-note" id="copyNote"></span>
+</div>
+<pre aria-label="Generated prompt" id="promptOut" tabindex="0"></pre>
+</div>
+</div>
+</div>
+</div>
+<nav aria-label="More pages" class="page-links">
+<a href="#/templates">Templates <span class="arr">→</span></a>
+<a href="#/examples">Examples <span class="arr">→</span></a>
+<a href="#/customizer">Customizer <span class="arr">→</span></a>
+<a href="#/rules">Rules <span class="arr">→</span></a>
+<a href="#/audit">Audit <span class="arr">→</span></a>
+</nav>
+</section>
+</div>
+<!-- ============ TEMPLATES ============ -->
+<div class="page" id="page-templates">
+<div class="wrap">
+<div class="page-head"><h1>Templates</h1></div>
+<div class="tpl-grid" id="tplGrid"></div>
+</div>
+</div>
+<!-- ============ EXAMPLES ============ -->
+<div class="page" id="page-examples">
+<div class="wrap">
+<div class="page-head"><h1>Make your own game</h1></div>
+<div class="ba-layout">
+<div aria-label="Version 2: the styled game maker" class="good-stage" id="baStage">
+<div aria-hidden="true" class="surface" data-depth="16">
+<svg class="boat" viewbox="0 0 120 64"><path d="M58 6 L58 34 L84 34Z" fill="#FFF6E5"></path><path d="M54 12 L54 34 L36 34Z" fill="#FF8FB5"></path><path d="M58 6 l14 4 -14 5Z" fill="#FF6B5E"></path><path d="M22 38 h78 l-10 15 H34Z" fill="#8A5A33"></path><path d="M22 38 h78 l-3 5 H26Z" fill="#FFC53D"></path><circle cx="48" cy="46" fill="#FFF6E5" r="3"></circle><circle cx="62" cy="46" fill="#FFF6E5" r="3"></circle><circle cx="76" cy="46" fill="#FFF6E5" r="3"></circle></svg>
+<svg class="waves" preserveaspectratio="none" viewbox="0 0 800 26"><path d="M0 14 Q25 4 50 14 T100 14 T150 14 T200 14 T250 14 T300 14 T350 14 T400 14 T450 14 T500 14 T550 14 T600 14 T650 14 T700 14 T750 14 T800 14 L800 26 L0 26Z" fill="rgba(55,224,255,.28)"></path><path d="M0 14 Q25 4 50 14 T100 14 T150 14 T200 14 T250 14 T300 14 T350 14 T400 14 T450 14 T500 14 T550 14 T600 14 T650 14 T700 14 T750 14 T800 14" fill="none" stroke="#8FE3FF" stroke-width="2.5"></path></svg>
+</div>
+<svg aria-hidden="true" class="jelly j1" data-depth="10" viewbox="0 0 60 84"><path d="M6 34 a24 22 0 0 1 48 0Z" fill="rgba(255,143,181,.85)"></path><circle cx="22" cy="24" fill="#fff" r="3"></circle><circle cx="38" cy="20" fill="#fff" r="2.4"></circle><path d="M14 34 q-4 16 2 26 M26 36 q-3 18 2 30 M38 36 q3 16 -2 28 M48 34 q4 14 -1 24" fill="none" stroke="#FF8FB5" stroke-linecap="round" stroke-width="3"></path></svg>
+<svg aria-hidden="true" class="jelly j2" data-depth="7" viewbox="0 0 60 84"><path d="M6 34 a24 22 0 0 1 48 0Z" fill="rgba(140,225,255,.8)"></path><path d="M14 34 q-4 16 2 26 M26 36 q-3 18 2 30 M38 36 q3 16 -2 28 M48 34 q4 14 -1 24" fill="none" stroke="#8FE3FF" stroke-linecap="round" stroke-width="3"></path></svg>
+<svg aria-hidden="true" class="angler" data-depth="4" viewbox="0 0 130 84"><path d="M18 44 q26-26 62-20 q30 5 34 20 q-4 16-34 21 q-38 6-62-21Z" fill="#123A5C"></path><path d="M18 44 L2 30 q-2 14 0 28Z" fill="#0C2C48"></path><path d="M84 26 q10-16 26-18" fill="none" stroke="#7FA6BD" stroke-linecap="round" stroke-width="3"></path><circle class="lure" cx="114" cy="8" fill="#FFE98A" r="6"></circle><circle cx="94" cy="40" fill="#D9F2FF" r="4"></circle><path d="M96 54 q10 6 20 0 l-4 8 -4-7 -4 7 -4-7Z" fill="#FFF6E5"></path><path d="M52 34 q8 10 0 22" fill="none" stroke="#37E0FF" stroke-width="3"></path></svg>
+<svg aria-hidden="true" class="diver" data-depth="13" viewbox="0 0 70 96"><circle cx="35" cy="18" fill="#FFC53D" r="13"></circle><circle cx="35" cy="18" fill="#BFE3F5" r="8"></circle><path d="M35 31 v26 M35 40 L16 52 M35 40 L54 30 M35 57 L22 80 M35 57 L48 80" fill="none" stroke="#FF6B5E" stroke-linecap="round" stroke-width="7"></path><path d="M22 80 l-8 8 M48 80 l8 8" stroke="#FFC53D" stroke-linecap="round" stroke-width="6"></path><circle cx="52" cy="8" fill="none" r="3" stroke="#8FE3FF" stroke-width="2"></circle><circle cx="60" cy="0" fill="none" r="2" stroke="#8FE3FF" stroke-width="2"></circle></svg>
+<div aria-hidden="true" class="seabed" data-depth="3">
+<svg preserveaspectratio="none" viewbox="0 0 800 90"><path d="M0 90 L0 62 Q90 44 190 58 T420 54 T640 60 T800 50 L800 90Z" fill="#04101F"></path><path d="M60 66 q-6-30 4-46 M78 68 q2-26 14-38 M700 64 q-6-28 4-44 M718 66 q2-24 13-36" fill="none" stroke="#1FA86B" stroke-linecap="round" stroke-width="6"></path><circle cx="150" cy="72" fill="#FF8FA3" r="5"></circle><circle cx="168" cy="76" fill="#FFC53D" r="3.5"></circle><circle cx="560" cy="74" fill="#FF8FA3" r="4.5"></circle><path d="M300 78 l14-12 12 12Z" fill="#0C2C48"></path><path d="M470 80 l16-14 14 14Z" fill="#0C2C48"></path></svg>
+</div>
+<span class="snow" style="left:22%;top:-10px;animation-duration:11s"></span><span class="snow" style="left:38%;top:-10px;animation-duration:14s;animation-delay:2s"></span><span class="snow" style="left:55%;top:-10px;animation-duration:12s;animation-delay:4s"></span><span class="snow" style="left:70%;top:-10px;animation-duration:15s;animation-delay:1s"></span><span class="snow" style="left:84%;top:-10px;animation-duration:10s;animation-delay:3s"></span><span class="snow" style="left:8%;top:-10px;animation-duration:13s;animation-delay:5s"></span>
+<span class="krill" style="left:46%;bottom:120px"></span><span class="krill" style="left:50%;bottom:104px;animation-delay:.8s"></span><span class="krill" style="left:43%;bottom:96px;animation-delay:1.6s"></span>
+<span aria-hidden="true" class="hand-arrow" data-depth="14"><svg viewbox="0 0 90 54"><path d="M6 6 C34 34 58 42 80 38 M68 27 L81 38 L66 47" fill="none" stroke="#FFC53D" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"></path></svg><em>rarer = deeper!</em></span>
+<span class="ray" style="left:16%"></span><span class="ray" style="left:44%;animation-delay:1.2s"></span><span class="ray" style="left:70%;animation-delay:2.1s"></span>
+<span class="bubble" style="width:14px;height:14px;left:12%;bottom:120px"></span>
+<span class="bubble" style="width:9px;height:9px;left:80%;bottom:180px;animation-delay:1.4s"></span>
+<span class="bubble" style="width:18px;height:18px;left:64%;bottom:70px;animation-delay:2.6s"></span>
+<span class="pixel-fish" style="left:14%;bottom:230px"></span>
+<span class="pixel-fish" style="left:58%;bottom:160px;animation-delay:2s"></span>
+<span class="pixel-fish pf2" style="left:30%;bottom:320px;animation-delay:1s"></span>
+<span class="bubble" style="width:7px;height:7px;left:26%;bottom:90px;animation-delay:.7s"></span>
+<span class="bubble" style="width:11px;height:11px;left:48%;bottom:60px;animation-delay:3.4s"></span>
+<div aria-hidden="true" class="depth" id="depthRuler"></div>
+<p class="kicker">THEMED TRIVIA GAME</p>
+<h3>MAKE YOUR<br/>OWN <span class="cyan">GAME</span></h3>
+<p class="sub">Pick a theme. Rarer answer, deeper sink.</p>
+<div class="v2-form" data-depth="2">
+<label>THEME</label>
+<div class="v2-input">STAR WARS</div>
+<div class="v2-chips"><span>POKÉMON</span><span>VEX ROBOTICS</span><span>THE OFFICE</span><span>DINOSAURS</span></div>
+<button class="v2-cta" tabindex="-1" type="button">START THE DIVE</button>
+</div>
+</div>
+<aside class="ba-side">
+<figure aria-label="Bad example, version 1, shown small" class="bad-thumb">
+<div class="bad-frame">
+<div aria-hidden="true" class="exhibit-bar"><i></i><i></i><i></i><span class="exhibit-label">BAD EXAMPLE</span><span class="exhibit-x">✕</span></div>
+<div aria-hidden="true" class="v1-mini">
+<h3>Make your own <span class="grad">game</span> ✨</h3>
+<div class="v1-lines"><i></i><i></i></div>
+<div class="v1-form">
+<div class="v1-input">e.g. Star Wars</div>
+<div class="v1-chips"><span>Pokémon</span><span>VEX</span><span>Dinosaurs</span></div>
+<button class="v1-cta" tabindex="-1" type="button">Generate ✨</button>
+</div>
+</div>
+</div>
+</figure>
+<div class="ba-notes" id="baNotes">
+<ol>
+<li>VT323 everywhere</li>
+<li>Drawn pixel trench</li>
+<li>Square corners, hard shadows</li>
+<li>Depth ruler = score</li>
+</ol>
+</div>
+</aside>
+</div>
+<p class="ba-line rv">Same features. One world.</p>
+</div>
+</div>
+<!-- ============ RULES ============ -->
+<div class="page" id="page-rules">
+<div class="wrap">
+<div class="page-head"><h1>Rules</h1></div>
+<div class="rules" id="rulesList"></div>
+</div>
+</div>
+<!-- ============ AUDIT ============ -->
+<div class="page" id="page-audit">
+<div class="wrap">
+<div class="page-head"><h1>Audit</h1></div>
+<div class="audit-grid">
+<div aria-label="AI design tells" class="tells" id="tells" role="group"></div>
+<div>
+<div class="score-panel" id="scorePanel">
+<div class="score-top">
+<span class="score-num"><span id="scoreNum">0</span><small> / 12</small></span>
+<span class="verdict" id="verdict">Tick what yours has</span>
+</div>
+<div aria-hidden="true" class="meter" id="meter"></div>
+</div>
+<div class="out-panel">
+<div class="out-actions">
+<button class="btn btn-yellow" disabled="" id="copyFixBtn" style="opacity:.45" type="button">Copy fix</button>
+<span aria-live="polite" class="copy-note" id="fixNote"></span>
+</div>
+<pre aria-label="Generated fix prompt" id="fixOut" tabindex="0">Tick a tell. The fix writes itself.</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ============ CUSTOMIZER ============ -->
+<div class="page" id="page-customizer">
+<div class="wrap cz-wrap">
+<div class="page-head"><h1>Customizer</h1></div>
+<div class="cz-studio">
+<section aria-label="Describe your page" class="cz-chat">
+<div aria-live="polite" class="cz-msgs" id="czMsgs"></div>
+<span class="cz-target" id="czTarget"><span id="czTargetName"></span><button aria-label="Stop targeting" id="czTargetClear" type="button">✕</button></span>
+<div class="cz-ask">
+<textarea aria-label="Describe your page or ask for a change" id="czAsk" placeholder="Describe your page…" rows="2"></textarea>
+<button class="btn btn-primary" id="czAskBtn" type="button">Generate</button>
+</div>
+<div aria-label="Variations" class="cz-variations" id="czVariations"></div>
+<div aria-label="Versions" class="cz-versions" id="czVersions"></div>
+<div>
+<p class="cz-label">Start with one</p>
+<div class="cz-starters" id="czStarters" style="margin-top:8px"></div>
+</div>
+<div>
+<p class="cz-label">Fix the vibe-coded stuff</p>
+<div class="cz-fixes" id="czFixes" style="margin-top:8px"></div>
+</div>
+<div>
+<p class="cz-label">Quick actions</p>
+<div class="cz-quick" id="czQuick" style="margin-top:8px"></div>
+</div>
+<div>
+<p class="cz-label">Style direction</p>
+<div aria-label="Style direction" class="cz-worlds" id="czWorlds" role="group" style="margin-top:8px"></div>
+</div>
+</section>
+<div class="cz-preview-col">
+<div aria-label="Preview tools" class="cz-toolbar" role="toolbar">
+<button aria-pressed="true" class="cz-tbtn" id="czDeviceDesktop" type="button">Desktop</button>
+<button aria-pressed="false" class="cz-tbtn" id="czDevicePhone" type="button">Phone</button>
+<button class="cz-tbtn" id="czVariationsBtn" type="button">3 variations</button>
+<span class="spacer"></span>
+<span aria-live="polite" class="copy-note" id="czCopyNote"></span>
+<button class="cz-tbtn" id="czDownload" type="button">Download page</button>
+<button class="cz-tbtn primary" id="czCopyPrompt" type="button">Copy prompt</button>
+</div>
+<div class="cz-artboard-frame" id="czFrame">
+<div aria-hidden="true" class="cz-frame-bar"><i style="background:#FF6B5E"></i><i style="background:#FFC53D"></i><i style="background:#1FA8A0"></i></div>
+<span class="cz-frame-name" id="czFrameName">your page</span>
+<div aria-label="Generated page preview. Click anything to ask about it." class="cz-artboard" id="czArtboard">
+<div aria-hidden="true" class="cz-paint-overlay" id="czPaintOverlay"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<script src="js/main.js"></script>
+
+
+</body>
+</html>
